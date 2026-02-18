@@ -1,0 +1,180 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #efefef;
+}
+
+nav {
+    background-color: rgba(58, 57, 66, 0.8); 
+    padding: 15px;
+    position: sticky;
+    top: 20px;
+    height: 40px;
+    border-radius: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    max-width: 40%;
+    margin: 0 auto;
+    backdrop-filter: blur(10px);
+    transition: max-width 0.5s ease;
+    border: #a5a7bd solid 2px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0 20px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+nav a {
+    font-family: sans-serif;
+    color: #d8d6dd;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: 1000;
+    font-size: 25px;
+    transition: color 0.5s ease;
+    transition: font-size 0.5s ease;
+}
+
+
+nav a:hover {
+    color: #ffffff;
+    font-size: 30px;
+}
+footer {
+    background-color: #a5a7bd;
+    color: #fff;
+    text-align: center;
+    padding: 45px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+}
+.hero-banner {
+    margin: 0; /* Remove default margin */
+    padding: 0; /* Remove default padding */
+    overflow: hidden; /* Ensures the image is cropped */;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: auto; /* Maintain aspect ratio */
+    object-fit: cover; /* Crop and zoom the image */
+    object-position: center; /* Center the image */
+    display: block; /* Remove bottom space caused by inline elements */
+}
+nav:hover {
+    max-width: 90%;
+    
+    transition: max-width 1s ease;
+}
+
+
+.hero{
+    background-image: url('Learners.png');
+    height: 100vh;
+    width: 100%;
+    margin-top: -75px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.container {
+    padding-top: 40px;
+}
+
+.intro h1 {
+    font-size: 36px;
+    font-family: sans-serif;
+    font-weight: 1000;
+    color: #54578b;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    max-width: 1200px;
+    padding-bottom: 10px;
+
+
+}
+
+.about {
+    padding-right: 160px;
+    flex-direction: column;
+    line-height: 1.6;
+}
+.intro {
+    
+    font-family: sans-serif;
+    color: #3a3942;
+    margin: 10px 0 20px 0;
+    font-size: 18px;
+    font-weight: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 10px;
+    flex-direction: row;
+}
+
+.learnerlogo {
+    display: block;
+    margin: 20px auto;
+    height: 500px;
+}
+.quickheader {
+    text-align: center;
+    font-size: 36px;
+    font-family: sans-serif;
+    font-weight: 1000;
+    color: #54578b;
+    font-size: 36px;
+    font-weight: 1000;
+}
+
+.quicklinks {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 30px 10px;
+    margin: 10px auto;
+    border-radius: 15px;
+}
+
+.quicklinks a {
+    padding: 100px 200px;
+    background: #4a4952;
+    color: #d8d6dd;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 30px;
+    transition: all 0.3s ease;
+    border: 8px solid #a5a7bd;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.quicklinks a:hover {
+    background: linear-gradient(135deg, #a5a7bd 0%, #c5c7d5 100%);
+    color: #fff;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+    border-color: #ffffff;
+}
+
+.quicklinks a:active {
+    transform: translateY(-2px);
+}
